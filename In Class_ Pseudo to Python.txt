@@ -1,0 +1,79 @@
+print("hello")
+
+myvariable = 5
+
+def myfunction(x, y):
+    return (x + y)
+
+print(myfunction(myvariable, 10))
+
+mylist = [1, 2, 3, 4, 78, 92, "bob"]
+
+print(mylist[0])
+
+for x in mylist:
+    print(x)
+
+mydictionary = {"name": "George", "age": 42}
+
+#this is a comment
+#prints out the value of the dictionary
+for x in mydictionary:
+    print(mydictionary[x])
+
+for x in range (5):
+    print("hello")
+
+age = input("What is your age?" )
+print(age)
+
+while not age.isdigit():
+    print("That is not a number :(")
+    age = input ("What is your age? ")
+    print(age)
+
+#Task 1
+#Convert Text into uppercase, print result
+
+#.upper():
+
+#Task 2
+#Ask the user for two numbers, then print the result
+#Make sure user only enters a number
+num1 = int(input("Enter a number: "))
+#while not num1.isdigit
+num1 = int(input("Enter another number: "))
+#while not num2.isdigit
+total = num1 + num2
+print(total)
+
+#Task 3
+#Get an unknown amount of numbers from the user, add them together
+#Print the result
+#Looping ask the user until they say they are done
+
+#Consider using while loop
+
+#for infNum = int(input("Enter a number"))
+# User enters number
+# Number gets added to an array
+# While loop 
+# Input will ask for another number
+# User will continue to add numbers
+# Else, user wants to exit
+# Display exit message and add all numbers collected
+# Error message if infnum is any letter and loop back around the input\
+
+
+#Task 4
+#Have the user define a maximum whole number, print out a random number between 0 and their number. Allow the user to play again or quit.
+#import random
+#print(random.random())
+#print(random.randint(0, 100))
+
+#Task 5 Get a random number. If the number is even print “RIGHT”, if it’s odd, print “LEFT”. Do this ten times. Print out how many times it was “LEFT” and how many times it was “RIGHT”.
+#Create an array/range of ten numbers
+#Input randon integer from 0 - 100
+# If the number is even, print right
+# Else print left
+# Output should have a list of ten saying LEFT and RIGHT for every odd and even number
